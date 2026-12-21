@@ -1,0 +1,1 @@
+Versioned MQTT and HTTPS contracts, JSON Schemas and interoperability examples for Pesa Hub and Server.
